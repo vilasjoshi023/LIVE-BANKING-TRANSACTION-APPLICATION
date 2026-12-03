@@ -107,3 +107,19 @@ The project's structured Cassandra learning path follows the uploaded **Apache C
 Current continuation point: finish the Section 10 security/access-control pilot safely (LAB3 authentication is working; authorization enforcement and remaining-node rollout are pending). Then progress through multi-node operations, daily DBA work, repair/maintenance, backup/restore, PITR, monitoring and performance, followed by the remaining fundamentals and isolated upgrade/modernization topics. Cassandra 5.x-only SAI and 4.x-to-5.x upgrade work will not be applied to the 4.1.12 cluster.
 
 The original Master Program PDF and the four earlier Cassandra PDFs are included in the updated local upload bundle, but their PDF binaries are not yet committed to the repository. See [source PDF upload instructions](docs/reference-library/source-pdfs/README.md).
+
+
+## Six-Phase AWS Portfolio Build
+
+The Live Banking Transaction Application will be developed into an evidence-backed portfolio project using the six phases: Define, Design, Review, Refine, Build and Present. The AWS POC will use synthetic transactions only and will retain the existing Cassandra DBA work as its foundation.
+
+- [Portfolio project index](docs/portfolio-project/README.md)
+- [Six-phase project blueprint](docs/portfolio-project/six-phase-aws-banking-transaction-platform.md)
+- [Phase 1 – Define](docs/portfolio-project/phase-01-define.md)
+- [Phase 2 – Design](docs/portfolio-project/phase-02-design.md)
+- [Phase 3 – AWS Well-Architected review](docs/portfolio-project/phase-03-well-architected-review.md)
+- [Phase 4 – Threat model and peer review](docs/portfolio-project/phase-04-threat-model-peer-review.md)
+- [Phase 5 – Kiro AI-DLC and AWS CLI build](docs/portfolio-project/phase-05-build-aws-cli-kiro.md)
+- [Phase 6 – Case study and interviews](docs/portfolio-project/phase-06-present-interviews.md)
+
+The proposed performance, resiliency and recovery targets are acceptance criteria to validate, not completed results. AWS provisioning remains gated by account/Region selection, an approved budget cap and teardown plan.
